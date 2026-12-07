@@ -4,41 +4,48 @@
 Delhi, India · B.Tech in AI & ML (USAR, GGSIPU)
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-anurag9689.github.io-111827?style=flat-square)](https://anurag9689.github.io/)
+[![Blog](https://img.shields.io/badge/Blog-Technical%20Write--Ups-6d28d9?style=flat-square)](https://anurag9689.github.io/blog/)
 [![Resume](https://img.shields.io/badge/Resume-1--Page%20PDF-1d4ed8?style=flat-square)](https://anurag9689.github.io/Anurag_Pandey_Resume.pdf)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn--anurag--pandey---0a66c2?style=flat-square)](https://www.linkedin.com/in/-anurag-pandey-/)
 [![Email](https://img.shields.io/badge/Email-anuragpandey9689%40gmail.com-374151?style=flat-square)](mailto:anuragpandey9689@gmail.com)
 
 ---
 
-I build closed-loop **3D perception & robotic calibration pipelines**, **edge AI inference services**, and **real-time backend systems**. Most recently at **Terafac Technologies**, I worked across 3D vision (`vision-301`), the PNC platform backend (`api-103`), and 6D pose estimation (`vision-106`) deployed across **4 industrial robotic welding sites**.
+I build physics-grounded **3D computer vision & robotic manipulation systems** alongside **real-time cloud backends**. Currently, I'm focused on [**DexForgeVLA**](https://github.com/Anurag9689/DexForgeVLA) (an open-source 28-DoF dexterous manipulation & imitation-learning studio with cross-platform `v1.0.0` releases) and [**Quizzer**](https://quizzer.feignbird.live) (a live real-time classroom & exam platform deployed at `$0/mo` on GCP). Previously at **Terafac Technologies**, I worked across 3D vision (`vision-301`), the PNC backend (`api-103`), and Jetson Orin NX 6D pose estimation (`vision-106`) across **4 industrial robotic welding sites**.
 
 ```text
-perception (RealSense RGB-D, FoundationPose, SAM 2/3, STag PnP)
-    └── calibration (Kabsch/SVD, N-way 3D/2D Solvers & Modifiers, MoveT close-touch)
-            └── execution & cloud (api-103, Flask/Socket.IO, Go WebSockets, Jetson Orin NX, AWS/GCP)
+dexterous robotics (DexForgeVLA v1.0.0 · 28-DoF MuJoCo · EGGROLL · vla_api · 46 USDCraft assets)
+    ├── real-time cloud apps (Quizzer live on GCP VM/GCS + Cloudflare + Vercel · Go WebSockets · React)
+    └── industrial 3D vision (RealSense RGB-D · FoundationPose · Kabsch/SVD · Solvers & Modifiers)
 ```
 
 ---
 
-### Engineering Highlights
+### Current Main Projects
 
-* **Vision–Tactile 6D Pose Calibration (`vision-301`)** — Fused RealSense RGB-D, FoundationPose, Kabsch/SVD plane fitting, and sub-pixel STag fiducial PnP drift compensation, cutting weld seam error by **85–90% (`4.5 mm → 0.3 mm`)** in 18–22s.
+* [**DexForgeVLA (`v1.0.0`)**](https://github.com/Anurag9689/DexForgeVLA) — Open-source **28-DoF** dexterous manipulation & imitation studio (7-DoF Panda + 18-DoF Shadow Hand + 3-DOF active head gimbal) on **4 GB VRAM** with opposing vector-field graspability, evolved `879 KB` EGGROLL tactile reflexes (**89.3%** pass across 272 trials), 46 deformable/articulated assets, pluggable `vla_api` SDK/HTTP kit, and standalone Windows/Linux/macOS desktop apps.  
+  → [GitHub Releases `v1.0.0`](https://github.com/Anurag9689/DexForgeVLA/releases/tag/v1.0.0) · [Engineering Deep-Dive + 49s Video](https://anurag9689.github.io/blog/post.html?slug=dexforgevla-deep-dive) · [2-Min Glance + Teaser](https://anurag9689.github.io/blog/post.html?slug=dexforgevla-glance-summary)
+* [**Quizzer (`quizzer.feignbird.live`)**](https://quizzer.feignbird.live) — Live full-stack real-time classroom & exam platform (Go WebSocket room hubs + React/Vite rich LaTeX/media editor, live pause/lockout, item analysis, and 7-workspace Admin Co-Host center) deployed at **`$0/mo`** on a **GCP `e2-micro` VM** (IPv6 + Caddy + IAP) with automated WAL-safe **GCP Cloud Storage** backups, Cloudflare caching, and Vercel SPA hosting.  
+  → [Live App](https://quizzer.feignbird.live) · [6-Part Illustrated Guide (36 Screenshots)](https://anurag9689.github.io/blog/index.html?series=Quizzer%20Complete%20User%20Guide) · [Backend Repo](https://github.com/Anurag9689/Quizzer-Backend)
+
+---
+
+### Selected Production & Engineering Highlights
+
+* **Vision–Tactile 6D Pose Calibration (`vision-301`)** — Fused RealSense RGB-D, FoundationPose, Kabsch/SVD plane fitting, and sub-pixel STag fiducial PnP drift compensation across **4 industrial welding sites**, cutting seam error by **85–90% (`4.5 mm → 0.3 mm`)** in 18–22s.
 * **JSON-Configured Path Planning & Solvers/Modifiers** — Built declarative manual path alignment using pluggable N-way 3D plane / 2D line intersection Solvers and arc-length seam-shift Modifiers with near-weld close-touch probing, cutting calibration cycle time from **`~282s → ~90–100s`**.
 * **Edge AI & PNC Platform (`api-103`, `vision-106`, `obj_maker`)** — Architected and made `api-103` locally deployable for Terafac's PNC platform, optimized **FoundationPose** to run on **Jetson Orin NX**, and built a parametric 3D [**Object Generator**](https://obj-generator.vercel.app/) to synthesize random weldable assemblies.
 * **Backend & AI Systems (`AttentionVerse` — Contract)** — Built `thecoder-backend` / `thecoder-ai` (Django, Celery, Redis, OpenAI) for dynamic REST API & schema generation, `thecoder-search-2` (Python `ast` + LangChain + ChromaDB), and the **IIT Mandi iHUB Health API** (PostgreSQL + OpenCV OCR + Firebase alerts).
 
 ---
 
-### Selected Public Projects & Benchmarks
+### Other Public Projects
 
 | Project | Focus | Highlights |
 | :--- | :--- | :--- |
 | [**Object Generator**](https://obj-generator.vercel.app/) | 3D CAD / Geometry | Parametric generator synthesizing random weldable 3D assemblies |
 | [**Chess Stream**](https://github.com/Anurag9689/chess_stream) | Go · Flutter · WebRTC | 1v1 matchmaking & live chess/video streaming over WebRTC Data Channels |
 | [**SyncHub**](https://github.com/Anurag9689/SyncHub) | Flask · AWS S3 | Offline-first LAN object store with automatic delta sync to AWS S3 |
-| [**Quizzer-Backend**](https://github.com/Anurag9689/Quizzer-Backend) | Go · WebSockets | Concurrent Go WebSocket server with channels & mutex-guarded room hubs |
-| **DexGraspVLA MuJoCo Bridge** | MuJoCo · PyTorch | 7-DoF Panda + 18-DoF Shadow Hand, SAM 2 + Cutie tracking & DINOv2 heatmaps |
-| **ML Competitions** | PyTorch · ViT · LightGBM | FOOD-101 (**84.24% Top-1**) · I2V (**86.80% F1**) · Amazon ML multimodal pricing |
 
 ---
 
