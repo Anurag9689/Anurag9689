@@ -12,11 +12,11 @@ Delhi, India · B.Tech in AI & ML (USAR, GGSIPU)
 
 ---
 
-I build physics-grounded **3D computer vision & robotic manipulation systems** alongside **real-time cloud backends**. Currently, I'm focused on [**DexForgeVLA**](https://github.com/Anurag9689/DexForgeVLA) (an open-source 28-DoF dexterous manipulation & imitation-learning studio with standalone Windows/Linux/macOS desktop releases) and [**Quizzer**](https://quizzer.feignbird.live) (a live real-time classroom & exam platform deployed at `$0/mo` on GCP). Previously at **Terafac Technologies**, I worked across 3D vision (`vision-301`), the PNC backend (`api-103`), and Jetson Orin NX 6D pose estimation (`vision-106`) across **4 industrial robotic welding sites**.
+I build physics-grounded **3D computer vision & robotic manipulation systems** alongside **real-time cloud backends**. Currently, I'm focused on [**DexForgeVLA**](https://github.com/Anurag9689/DexForgeVLA) (open-source 28-DoF dexterous manipulation & imitation-learning studio with standalone Windows/Linux/macOS desktop releases), [**Quizzer**](https://quizzer.feignbird.live) (live real-time classroom & exam platform), and [**Chess Stream Arena**](https://chess.feignbird.live) (live 1v1 P2P WebRTC video chess for Web & Android) — both deployed at `$0/mo` on GCP. Previously at **Terafac Technologies**, I worked across 3D vision (`vision-301`), the PNC backend (`api-103`), and Jetson Orin NX 6D pose estimation (`vision-106`) across **4 industrial robotic welding sites**.
 
 ```text
 dexterous robotics (DexForgeVLA · 28-DoF MuJoCo · EGGROLL · vla_api · 46 USDCraft assets)
-    ├── real-time cloud apps (Quizzer live on GCP VM/GCS + Cloudflare + Vercel · Go WebSockets · React)
+    ├── real-time cloud apps (Quizzer & Chess Stream Arena live on GCP $0/mo · Go WebSockets · WebRTC P2P · LiveKit)
     └── industrial 3D vision (RealSense RGB-D · FoundationPose · Kabsch/SVD · Solvers & Modifiers)
 ```
 
@@ -30,6 +30,8 @@ dexterous robotics (DexForgeVLA · 28-DoF MuJoCo · EGGROLL · vla_api · 46 USD
 <!-- AUTO:DEXFORGE_RELEASE:END -->
 * [**Quizzer (`quizzer.feignbird.live`)**](https://quizzer.feignbird.live) — Live full-stack real-time classroom & exam platform (Go WebSocket room hubs + React/Vite rich LaTeX/media editor, live pause/lockout, item analysis, and 7-workspace Admin Co-Host center) deployed at **`$0/mo`** on a **GCP `e2-micro` VM** (IPv6 + Caddy + IAP) with automated WAL-safe **GCP Cloud Storage** backups, Cloudflare caching, and Vercel SPA hosting.  
   → [Live App](https://quizzer.feignbird.live) · [6-Part Illustrated Guide (36 Screenshots)](https://anurag9689.github.io/blog/index.html?series=Quizzer%20Complete%20User%20Guide) · [Backend Repo](https://github.com/Anurag9689/Quizzer-Backend)
+* [**Chess Stream Arena (`chess.feignbird.live`)**](https://chess.feignbird.live) — Live zero-signup 1v1 video, audio, chat & blitz chess arena (Flutter Web on Cloudflare Pages + auto-built Android APK via CI/CD) pairing a ~12 MB hardened Go coordinator on **GCP `e2-micro` (`$0/mo`)** (Turnstile + SHA-256 PoW, Cloudflare WAF) with hybrid **Direct P2P WebRTC** and automatic 8s **LiveKit** fallback.  
+  → [Play in Browser](https://chess.feignbird.live) · [Android APK Release](https://github.com/Anurag9689/chess_stream/releases/latest) · [4-Part Illustrated Guide](https://anurag9689.github.io/blog/index.html?series=Chess%20Stream%20Arena%20Guide) · [GitHub Repo](https://github.com/Anurag9689/chess_stream)
 
 ---
 
@@ -38,6 +40,7 @@ dexterous robotics (DexForgeVLA · 28-DoF MuJoCo · EGGROLL · vla_api · 46 USD
 <!-- AUTO:BLOGS:START -->
 * [**Building DexForgeVLA: Teaching a 28-DoF Dexterous Robot Hand to Feel, See, and Improvise on a 4 GB Laptop GPU**](https://anurag9689.github.io/blog/post.html?slug=dexforgevla-deep-dive) (`14 min read · 2026-12-08`)
 * [**DexForgeVLA at a Glance: A 28-DoF Physics-Grounded Dexterous Manipulation Studio on a 4 GB GPU**](https://anurag9689.github.io/blog/post.html?slug=dexforgevla-glance-summary) (`2 min read · 2026-12-08`)
+* [**Chess Stream Arena Guide**](https://anurag9689.github.io/blog/post.html?slug=chess-stream-introducing-arena) (`4-Part Series` · `2026-12-08`) — [Part 1](https://anurag9689.github.io/blog/post.html?slug=chess-stream-introducing-arena) · [Part 2](https://anurag9689.github.io/blog/post.html?slug=chess-stream-creating-and-joining-matches) · [Part 3](https://anurag9689.github.io/blog/post.html?slug=chess-stream-playing-in-the-arena) · [Part 4](https://anurag9689.github.io/blog/post.html?slug=chess-stream-p2p-webrtc-security-and-lichess-roadmap) · [Index](https://anurag9689.github.io/blog/index.html?series=Chess%20Stream%20Arena%20Guide)
 * [**Quizzer Complete User Guide**](https://anurag9689.github.io/blog/post.html?slug=quizzer-getting-started-roles-and-accounts) (`6-Part Series` · `2026-12-08`) — [Part 1](https://anurag9689.github.io/blog/post.html?slug=quizzer-getting-started-roles-and-accounts) · [Part 2](https://anurag9689.github.io/blog/post.html?slug=quizzer-teacher-studio-and-rich-quiz-builder) · [Part 3](https://anurag9689.github.io/blog/post.html?slug=quizzer-hosting-live-quiz-rooms) · [Part 4](https://anurag9689.github.io/blog/post.html?slug=quizzer-student-experience-joining-and-taking-quizzes) · [Part 5](https://anurag9689.github.io/blog/post.html?slug=quizzer-results-item-analysis-and-review) · [Part 6](https://anurag9689.github.io/blog/post.html?slug=quizzer-admin-command-center) · [Index](https://anurag9689.github.io/blog/index.html?series=Quizzer%20Complete%20User%20Guide)
 <!-- AUTO:BLOGS:END -->
 
@@ -57,7 +60,6 @@ dexterous robotics (DexForgeVLA · 28-DoF MuJoCo · EGGROLL · vla_api · 46 USD
 | Project | Focus | Highlights |
 | :--- | :--- | :--- |
 | [**Object Generator**](https://obj-generator.vercel.app/) | 3D CAD / Geometry | Parametric generator synthesizing random weldable 3D assemblies |
-| [**Chess Stream**](https://github.com/Anurag9689/chess_stream) | Go · Flutter · WebRTC | 1v1 matchmaking & live chess/video streaming over WebRTC Data Channels |
 | [**SyncHub**](https://github.com/Anurag9689/SyncHub) | Flask · AWS S3 | Offline-first LAN object store with automatic delta sync to AWS S3 |
 
 ---
