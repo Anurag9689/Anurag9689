@@ -69,10 +69,10 @@ dexterous robotics (DexForgeVLA · 28-DoF MuJoCo · EGGROLL · vla_api · 46 USD
 <!-- AUTO:SKILLS:START -->
 | Area | Technologies |
 | :--- | :--- |
-| **Languages** | `Python` · `C++` · `JavaScript/TypeScript` · `Java` · `Go` · `Dart` |
+| **Languages** | `Python` · `C++` · `JavaScript/TypeScript` · `Java` · `Go` · `Dart` · `SQL` |
 | **AI & 3D Vision** | `PyTorch` · `Open3D` · `OpenCV` · `MuJoCo` |
-| **Worked with** | `FoundationPose` · `SAM 2/3` · `DINOv2` · `ViT` |
-| **Backend & Cloud** | `FastAPI` · `Flask` · `Django/DRF` · `Go WebSockets` · `React` · `Flutter` · `WebRTC` · `PostgreSQL` · `Redis` · `AWS (EC2, S3)` · `GCP (VM, Buckets)` · `Docker` · `Nginx` · `Linux` |
+| **Foundation Models** | `FoundationPose` · `SAM 2/3` · `DINOv2` · `ViT` |
+| **Backend & Cloud** | `FastAPI` · `Flask` · `Django/DRF` · `WebSockets` · `React` · `Flutter` · `WebRTC` · `PostgreSQL` · `Redis` · `AWS (EC2, S3)` · `GCP (VM, GCS)` · `Docker` · `Nginx` · `Linux` |
 <!-- AUTO:SKILLS:END -->
 
 ---
